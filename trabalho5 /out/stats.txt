@@ -1,0 +1,35 @@
+[SEM CARGA] RefGen (120 ms)
+  T_nom (ms):    120.000
+  T mean (ms):   120.001787 | std: 0.178011 | min: 119.264375 | max: 120.735920
+  J mean (ms):   0.001787 | std: 0.178011 | min: -0.735625 | max: 0.735920
+
+[SEM CARGA] Model X (50 ms)
+  T_nom (ms):    50.000
+  T mean (ms):   49.999769 | std: 0.182159 | min: 48.241146 | max: 51.669358
+  J mean (ms):   -0.000231 | std: 0.182159 | min: -1.758854 | max: 1.669358
+
+[SEM CARGA] Model Y (50 ms)
+  T_nom (ms):    50.000
+  T mean (ms):   49.999639 | std: 0.178543 | min: 48.335693 | max: 51.605603
+  J mean (ms):   -0.000361 | std: 0.178543 | min: -1.664307 | max: 1.605603
+
+[SEM CARGA] Control v (50 ms)
+  T_nom (ms):    50.000
+  T mean (ms):   49.999773 | std: 0.172550 | min: 48.348112 | max: 51.612849
+  J mean (ms):   -0.000227 | std: 0.172550 | min: -1.651888 | max: 1.612849
+
+[SEM CARGA] Linearize u (40 ms)
+  T_nom (ms):    40.000
+  T mean (ms):   39.999786 | std: 0.157015 | min: 38.523421 | max: 41.352033
+  J mean (ms):   -0.000214 | std: 0.157015 | min: -1.476579 | max: 1.352033
+
+[SEM CARGA] Robot (30 ms)
+  T_nom (ms):    30.000
+  T mean (ms):   30.000427 | std: 0.143713 | min: 28.604957 | max: 31.388327
+  J mean (ms):   0.000427 | std: 0.143713 | min: -1.395043 | max: 1.388327
+
+[SEM CARGA] UI/Logger (~100 ms)
+  T_nom (ms):    100.000
+  T mean (ms):   100.001333 | std: 0.192278 | min: 98.518643 | max: 101.620220
+  J mean (ms):   0.001333 | std: 0.192278 | min: -1.481357 | max: 1.620220
+
